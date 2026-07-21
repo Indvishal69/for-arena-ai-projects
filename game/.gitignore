@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+*.apk
+*.aab
+*.keystore
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/capturable.env
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

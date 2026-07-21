@@ -1,0 +1,25 @@
+{
+  "name": "stack-tower-game",
+  "version": "1.0.0",
+  "description": "A fun stack tower game for mobile",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "npx cap copy",
+    "android": "npx cap open android",
+    "sync": "npx cap sync"
+  },
+  "keywords": [
+    "game",
+    "html5",
+    "mobile",
+    "android"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^8.4.2",
+    "@capacitor/cli": "^8.4.2",
+    "@capacitor/core": "^8.4.2"
+  }
+}

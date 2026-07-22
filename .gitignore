@@ -1,0 +1,43 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Visual Studio / Rider / VS Code
+*.csproj
+*.sln
+*.sln.DotSettings.user
+*.user
+*.userprefs
+*.suo
+*.DotSettings
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Unity cache
+Assets/AssetStoreTools*
+*.unitypackage
+
+# iOS
+*.xcodeproj/
+*.xcworkspace/
+Pods/
+
+# Android
+*.apk
+*.aab
+local.properties
+*.keystore
+
+# Gradient cache
+Assets/GradientColorKeyWarning.txt
